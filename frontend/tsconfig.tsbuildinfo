@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/main.tsx","./src/store.tsx","./src/telegram.ts","./src/types.ts","./src/vite-env.d.ts","./src/pages/AdminPage.tsx","./src/pages/CartPage.tsx","./src/pages/CatalogPage.tsx","./src/pages/OrdersPage.tsx","./src/pages/ProfilePage.tsx","./src/pages/ProxiesPage.tsx"],"version":"5.9.3"}
